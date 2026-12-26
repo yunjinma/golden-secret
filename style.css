@@ -24,7 +24,7 @@
 .hero-copy .eyebrow {font-size:12px;letter-spacing:.18em}
 .hero-logo {width:min(100%,640px);mask-image:radial-gradient(ellipse at center,#000 68%,transparent 96%)}
 .button {min-width:176px;justify-content:center;letter-spacing:-.01em}
-.letter-articles .motif-box {background:#fffaf4;min-height:218px}
+.letter-articles .motif-box {background-color:#fffaf4;min-height:218px}
 .motif-box.image-feature{border:0;background-color:#56111a;background-repeat:no-repeat}
 .routine-photo{background-image:url('./images/studio.png');background-size:auto 155%;background-position:66% 14%}
 .detail-photo{background-image:url('./images/poster.webp');background-size:160% auto;background-position:51% 42%}
